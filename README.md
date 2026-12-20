@@ -1,6 +1,6 @@
 [![make.fun](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/c/best-flight-game-20261220-1200)
-[![rank](https://make.fun/badge/best-flight-game-20261220-1200/wangxizheng23/makefun-flightgame20261220/rank.svg)](https://make.fun/c/best-flight-game-20261220-1200)
-[![reward](https://make.fun/badge/best-flight-game-20261220-1200/wangxizheng23/makefun-flightgame20261220/reward.svg)](https://make.fun/c/best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/wangxizheng23/makefun-flightgame-20261220/rank.svg)](https://make.fun/c/best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/wangxizheng23/makefun-flightgame-20261220/reward.svg)](https://make.fun/c/best-flight-game-20261220-1200)
 
 # Aurora Freight: Polar Night
 
